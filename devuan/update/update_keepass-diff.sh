@@ -38,5 +38,5 @@ fi
 
 if [ "$compile" = "true" ]; then
   cd ~/src/$application || return
-  RUSTFLAGS="-C target-cpu=native" cargo install keepass-diff
+  RUSTFLAGS="-C target-cpu=native" cargo install --locked keepass-diff --version 1.2.0
 fi
